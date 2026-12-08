@@ -1,0 +1,25 @@
+{
+ "name": "Chef Fabrício Diniz",
+ "short_name": "Chef Fabrício",
+ "description": "Alta gastronomia na sua mesa. Chef em domicílio, eventos, aulas e consultoria no Rio de Janeiro.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#120d0b",
+ "theme_color": "#120d0b",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

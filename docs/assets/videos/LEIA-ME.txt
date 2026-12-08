@@ -1,0 +1,4 @@
+Coloque seus videos aqui (mp4 H.264, sem audio de preferencia):
+  hero.mp4    -> video de fundo do topo (horizontal, 8-15s, em loop)
+  reel-1.mp4 ... reel-6.mp4 -> cards verticais 9:16 da secao "Na cozinha"
+Se o arquivo nao existir, o site mostra uma animacao generativa no lugar.
